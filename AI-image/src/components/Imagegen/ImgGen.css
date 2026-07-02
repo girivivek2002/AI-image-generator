@@ -1,0 +1,60 @@
+.ai-image{
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+    align-items: center;
+    margin-top: 80px;
+    gap: 30px;
+}
+
+.heading{
+    font-size: 1.5rem;
+    font-weight: 500;
+    padding-bottom: 30px;
+
+}
+.heading span{
+    color: rgb(224, 7, 162);
+}
+
+.image img{
+    width: 450px;
+    height: 450px;
+    border-radius: 20px;
+}
+
+.search{
+    display: flex;
+    width: 1000px;
+    height: 95px;
+    margin-top: 50px;
+    align-items: center;
+    justify-content: space-around;
+    background-color: rgb(191, 211, 243);
+     border-radius: 50px;
+   
+
+}
+.search input{
+    height: 50px;
+    width: 600px;
+    background: transparent;
+    border: none;
+    outline: none;
+    font-size: 18px;
+    color: rgb(12, 12, 12);
+    padding-left: 35px;
+    margin-left: 35px;
+   
+}
+.generate-btn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 300px;
+    height: 85px;
+    font-size: 20px;
+    
+    background-color: rgb(241, 18, 211);
+    border-radius: 40px;
+}
